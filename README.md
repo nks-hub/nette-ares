@@ -210,6 +210,8 @@ Contributions are welcome! For major changes, please open an issue first.
 - 🐛 **Bug reports:** [GitHub Issues](https://github.com/nks-hub/nette-ares/issues)
 - 📖 **ARES API docs:** [ares.gov.cz](https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/v3/api-docs)
 
+[![GitHub stars](https://img.shields.io/github/stars/nks-hub/nette-ares?style=social)](https://github.com/nks-hub/nette-ares/stargazers)
+
 ## License
 
 MIT License — see [LICENSE](LICENSE) for details.
